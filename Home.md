@@ -1,4 +1,5 @@
 # Tech Journal
 ## Courses
 [SEC-110-01](https://github.com/skyleroriordan/my-tech-journal/wiki/SEC-110-01)
+
 SYS-140-01

@@ -2,4 +2,4 @@
 ## Courses
 [SEC-110-01](https://github.com/skyleroriordan/my-tech-journal/wiki/SEC-110-01)
 
-SYS-140-01
+[SYS-140-01](https://github.com/skyleroriordan/my-tech-journal/wiki/SYS-140-01)

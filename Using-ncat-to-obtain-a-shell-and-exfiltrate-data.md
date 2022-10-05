@@ -1,0 +1,2 @@
+Using ncat attackers can obtain a shell of a remote system to get access and steal data. Attacker types command: ncat [IP] [PORT]. 
+Can use a reverse shell to bypass firewall. Attacker decides which port to use and open. Victim tricked into opening doc that connects to attacker, similar to malware. Gets around firewall because firewalls let outbound traffic out. after getting in, attacker can run arbitrary commands to scope victim out.

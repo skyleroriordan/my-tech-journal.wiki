@@ -1,1 +1,0 @@
-For this lab I used kali to run a nmap scan of open ports.

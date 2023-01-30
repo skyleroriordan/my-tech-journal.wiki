@@ -1,1 +1,1 @@
-sds
+For this lab I pinged a windows system and a website and recorded it using Wireshark.   

@@ -1,0 +1,1 @@
+For this lab I created a subnetting table and then used cisco packet tracer to create the networks. The math of calculating the subnets was pretty hard for me.

@@ -12,9 +12,7 @@ added a DNS record: to do this go to DNS manger in the server manager. Make new 
 
 Added new users on the AD DS. Make a domain admin user and a non-privileged account.
 
-Make sure to change the preferred DNS server on wk01
-
-Then had wk01 join the domain.
+Make sure to change the preferred DNS server on wk01 and have it join domain
 
  
 

@@ -1,1 +1,17 @@
-sdttd
+For this lab I configured the dhcp workstation and then accessed it through a shell on wk01.
+
+Things/ commands to remember:
+
+use nmtui: because its much easier
+
+to add a user to the wheel group use: usermod -aG wheel username
+
+to get a shell use: ssh then skyler@dhcp01-skyker
+
+to install tree use: yum install -y tree (might have to use sudo)
+
+Sudo -i keeps user as sudo for a longer period
+
+to see first 10 commands use: history | head -n 10
+
+

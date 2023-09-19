@@ -1,8 +1,8 @@
 # Tech Journal
 ## Courses
-[SEC-110-01](https://github.com/skyleroriordan/my-tech-journal/wiki/SEC-110-01)
+[SEC-110](https://github.com/skyleroriordan/my-tech-journal/wiki/SEC-110-01)
 
-[SYS-140-01](https://github.com/skyleroriordan/my-tech-journal/wiki/SYS-140-01)
+[SYS-140](https://github.com/skyleroriordan/my-tech-journal/wiki/SYS-140-01)
 
 [NET 150](https://github.com/skyleroriordan/my-tech-journal/wiki/NET-150)
 

@@ -16,8 +16,4 @@ to see first 10 commands use: history | head -n 10
 
 [How to set up static IP in CentOS](https://github.com/skyleroriordan/my-tech-journal/wiki/How-to-to-set-up-static-IP-on-CentOS:)
 
-How to to set up static IP on CentOS: first login as root. type nmtui. Click edit a connection and then the ethernet connection displayed. Change it from automatic to manual. Enter in the IP, the gateway, the DNS server and the search domain. Click ok and back and then quit and restart the network.
-
-
-
 

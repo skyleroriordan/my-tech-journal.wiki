@@ -1,4 +1,4 @@
-9/6/23:
+**9/6/23:**
 
 Active directory (AD)
 core services
@@ -17,7 +17,7 @@ MX- Mail Exchange used to identify email server for domain
 SRV- Service locator used to locate services like SIP servers and Conference Serves
 
 
-9/13/23:
+**9/13/23:**
 
 Linux:
 Kernel= central part of os
@@ -38,7 +38,27 @@ Storage
 Connectivity
 Security
 
-9/20/23
+
+**9/20/23**
+
+dhcp:
+No dhcp = manual assignment (ew) 
+Scope = range of ips dhcp can lease out
+Lease = temp assignment of ip for client
+BOOTP = older protocol (dhcp replaced it)
+
+Rwx = read, write execute
+
+**9/27/23**
+
+Schema = blueprint
+
+Group policy objects are assigned to OUs that have users or computers
+Group policy management GUI: edits group policy on server to apply to other machines
+Gpedit: edits on local machine
+Gpresult /r: displays applied group policy objects
+
+
 
 
 

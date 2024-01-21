@@ -1,1 +1,1 @@
-For this lab I st
+For this lab I started setting up my environment. I set up my pfsense firewall, my DNS server, a management server, and joined my workstation to my domain   

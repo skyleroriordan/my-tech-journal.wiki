@@ -19,3 +19,8 @@ Remove-ADOrganizationalUnit -Identity "OU=Test OU,DC=skyler,DC=local" -Recursive
 
 ***
 
+To access the windows log in PowerShell I used the command
+
+`Get-EventLog -LogName System -Source "Application Management Group Policy"`
+
+

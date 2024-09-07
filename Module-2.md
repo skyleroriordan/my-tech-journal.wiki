@@ -13,5 +13,16 @@ Nmap can find: Active devices, listening ports, what service on those ports, use
 -p species the port
 
 
+**Active Discovery Lab**
+
+In this activity you are going to enumerate the hosts in our target network 10.0.5.0/24 using various techniques beginning with "living-off-the-land techniques" and then by adding tools to the mix. 
+
+There are live systems on 10.0.5.2,21,22,23 (there may be some more as well).
+
+Use Wireshark on Kali to begin capture on the eth0 Go ahead and manually ping 10.0.5.21 and make sure to capture the ICMP echo request and reply.
+
+1. Screenshot of a Wireshark capture that shows ICMP requests and replies to and from 10.0.5.2 
+
+
 
 

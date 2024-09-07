@@ -23,6 +23,40 @@ Use Wireshark on Kali to begin capture on the eth0 Go ahead and manually ping 10
 
 1. Screenshot of a Wireshark capture that shows ICMP requests and replies to and from 10.0.5.2 
 
+![image](https://github.com/user-attachments/assets/586573b2-6b41-4db3-8684-97d356fafccf)
+
+2. bash script that pings IP’s in the range of 10.0.5.2-10.0.5.50
+
+
+Cat of sweep.txt
+
+![image](https://github.com/user-attachments/assets/676d5b49-aeb2-4f96-b78d-4290f8716aa2)
+
+
+3. bash script that uses fping and shows an output of what hosts are up within that same range
+
+
+Cat of sweep2.txt
+
+![image](https://github.com/user-attachments/assets/a3cf49bb-cd42-432f-895e-36a12136c8da)
+
+4. Nmap scan of the IP 10.0.5.21 and a related Wireshark capture
+
+![image](https://github.com/user-attachments/assets/ba2734ef-2765-40e6-8272-111f016438a8)
+
+5. Closely examine What destination ports and protocols were used in the use case?  What observations do you have when comparing this to the ping and fping tests? 
+
+The ping and fping just used ICMP protocol whereas Nmap used TCP as well. 
+The description ports used were 443 for the SYN and 80 for the ACK
+
+6. bash script that conducts an nmap -sn scan of 10.0.5.2-50 and outputs the list of IP addresses to sweep3.txt 
+ 
+Output of sweep3.txt
+
+![image](https://github.com/user-attachments/assets/96bf4110-bd41-4bf1-9c26-264fbca61583)
+
+
+
 
 
 

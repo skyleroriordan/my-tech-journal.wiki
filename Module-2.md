@@ -54,6 +54,7 @@ The description ports used were 443 for the SYN and 80 for the ACK
 6. bash script that conducts an nmap -sn scan of 10.0.5.2-50 and outputs the list of IP addresses to sweep3.txt 
 
 [Script](https://github.com/skyleroriordan/my-tech-journal/blob/19c132d092964b6ace3c14feb942024ef5327e1f/nmapscript.bash)
+
 Output of sweep3.txt
 
 ![image](https://github.com/user-attachments/assets/96bf4110-bd41-4bf1-9c26-264fbca61583)

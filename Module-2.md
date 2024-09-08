@@ -31,8 +31,7 @@ Use Wireshark on Kali to begin capture on the eth0 Go ahead and manually ping 10
 
 ![image](https://github.com/user-attachments/assets/2d20f7d4-32f1-4371-aecd-7908b34e99f9)
 
-
-[script](https://github.com/skyleroriordan/my-tech-journal/blob/19c132d092964b6ace3c14feb942024ef5327e1f/pingdel2.bash#L7)
+[Script](https://github.com/skyleroriordan/my-tech-journal/blob/a869aed0e0b173fcf2b32baca9efa92891237f67/sec335/pingdel2.bash)
 
 Cat of sweep.txt
 
@@ -44,7 +43,7 @@ Cat of sweep.txt
 ![image](https://github.com/user-attachments/assets/9a63047c-320d-41d0-b25e-d519768c4edc)
 
 
-[Script](https://github.com/skyleroriordan/my-tech-journal/blob/19c132d092964b6ace3c14feb942024ef5327e1f/fpingdel3.bash)
+[Script](https://github.com/skyleroriordan/my-tech-journal/blob/a869aed0e0b173fcf2b32baca9efa92891237f67/sec335/fpingdel3.bash)
 
 Cat of sweep2.txt
 
@@ -63,8 +62,7 @@ The description ports used were 443 for the SYN and 80 for the ACK
 
 ![image](https://github.com/user-attachments/assets/fedd0752-5e4e-49de-86b6-ddcb536d68ac)
 
-
-[Script](https://github.com/skyleroriordan/my-tech-journal/blob/19c132d092964b6ace3c14feb942024ef5327e1f/nmapscript.bash)
+[Script](https://github.com/skyleroriordan/my-tech-journal/blob/a869aed0e0b173fcf2b32baca9efa92891237f67/sec335/nmapscript.bash)
 
 Output of sweep3.txt
 

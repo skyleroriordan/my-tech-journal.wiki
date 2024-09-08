@@ -25,7 +25,12 @@ Use Wireshark on Kali to begin capture on the eth0 Go ahead and manually ping 10
 
 ![image](https://github.com/user-attachments/assets/586573b2-6b41-4db3-8684-97d356fafccf)
 
+
+
 2. bash script that pings IP’s in the range of 10.0.5.2-10.0.5.50
+
+![image](https://github.com/user-attachments/assets/2d20f7d4-32f1-4371-aecd-7908b34e99f9)
+
 
 [script](https://github.com/skyleroriordan/my-tech-journal/blob/19c132d092964b6ace3c14feb942024ef5327e1f/pingdel2.bash#L7)
 
@@ -35,6 +40,9 @@ Cat of sweep.txt
 
 
 3. bash script that uses fping and shows an output of what hosts are up within that same range
+
+![image](https://github.com/user-attachments/assets/9a63047c-320d-41d0-b25e-d519768c4edc)
+
 
 [Script](https://github.com/skyleroriordan/my-tech-journal/blob/19c132d092964b6ace3c14feb942024ef5327e1f/fpingdel3.bash)
 
@@ -52,6 +60,9 @@ The ping and fping just used ICMP protocol whereas Nmap used TCP as well.
 The description ports used were 443 for the SYN and 80 for the ACK
 
 6. bash script that conducts an nmap -sn scan of 10.0.5.2-50 and outputs the list of IP addresses to sweep3.txt 
+
+![image](https://github.com/user-attachments/assets/fedd0752-5e4e-49de-86b6-ddcb536d68ac)
+
 
 [Script](https://github.com/skyleroriordan/my-tech-journal/blob/19c132d092964b6ace3c14feb942024ef5327e1f/nmapscript.bash)
 

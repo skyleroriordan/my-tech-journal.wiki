@@ -70,6 +70,7 @@ Output of sweep3.txt
 
 ![image](https://github.com/user-attachments/assets/96bf4110-bd41-4bf1-9c26-264fbca61583)
 
+**Lab 2.1 - Port Scanning 1**
 
 
 

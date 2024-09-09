@@ -68,5 +68,9 @@ Figure out how to run a version scan against only the ports exposed above. Provi
 
 Increase the output by running OS Detection, Version Detection, Script Scanning and traceroute against your windows 10 target. Provide a screenshot showing your command and output. You will notice we have smb and netbios related information.
 
+![image](https://github.com/user-attachments/assets/f26176af-2306-4611-88f6-0f0cb15e87c8)
+
+
+
 Reflection: I found this lab to be fairly straightforward other than I couldn't get xfreerdp to work at first. It turned out to just be a simple syntax error but it did take up like two hours. 
 

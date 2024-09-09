@@ -80,7 +80,7 @@ Output of sweep3.txt
 
 ![image](https://github.com/user-attachments/assets/0bcf1c34-a3e2-4ac8-9838-108321aa58fa)
 
-
+[Script](https://github.com/skyleroriordan/my-tech-journal/blob/5de275c364390b7420ed88237f82d4fc48eed844/sec335/portscanner.sh)
 
 output
 

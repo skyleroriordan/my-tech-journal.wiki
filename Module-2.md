@@ -70,6 +70,24 @@ Output of sweep3.txt
 
 **Lab 2.1 - Port Scanning 1**
 
+1. screenshot of a wireshark capture of a TCP handshake after executing the bash echo
+
+![image](https://github.com/user-attachments/assets/80235281-518d-4177-9dc3-618d8bc4f466)
+
+![image](https://github.com/user-attachments/assets/1d8f3349-0b72-49fa-8f4a-04b90b6033d6)
+
+2.  a bash script that provides CSV output with the enhancement of showing whether the port is open or closed.
+
+![image](https://github.com/user-attachments/assets/0bcf1c34-a3e2-4ac8-9838-108321aa58fa)
+
+
+
+output
+
+![image](https://github.com/user-attachments/assets/158a527e-554e-4c86-99b4-45eadfb752a7)
+
+
+
 
 
 

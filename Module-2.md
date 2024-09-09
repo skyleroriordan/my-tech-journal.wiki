@@ -16,3 +16,5 @@ Nmap can find: Active devices, listening ports, what service on those ports, use
 [Active Discovery Lab](https://github.com/skyleroriordan/my-tech-journal/wiki/Active-Discovery-Lab)
 
 [Lab 2.1 - Port Scanning 1](https://github.com/skyleroriordan/my-tech-journal/wiki/Lab-2.1-%E2%80%90-Port-Scanning-1)
+
+[Lab 2.2 - Port Scanning 2](https://github.com/skyleroriordan/my-tech-journal/wiki/Lab-2.2-%E2%80%90-Port-Scanning-2)

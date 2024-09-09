@@ -70,6 +70,7 @@ Increase the output by running OS Detection, Version Detection, Script Scanning 
 
 ![image](https://github.com/user-attachments/assets/f26176af-2306-4611-88f6-0f0cb15e87c8)
 
+![image](https://github.com/user-attachments/assets/e64fc20a-b709-4d86-9be4-798c1676a2e4)
 
 
 Reflection: I found this lab to be fairly straightforward other than I couldn't get xfreerdp to work at first. It turned out to just be a simple syntax error but it did take up like two hours. 

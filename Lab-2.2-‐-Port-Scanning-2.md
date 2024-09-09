@@ -15,7 +15,9 @@ Deliverable 1.  Observe and repeat the following interaction between kali and yo
 ![image](https://github.com/user-attachments/assets/0697d544-4464-41d8-af5a-6470b0461476)
 
 2. nmap rdp
-Deliverable 2. Figure out how to enable Remote Desktop Services on your windows 10 system using powershell or the command prompt and conduct an nmap scan against the rdp tcp port from your kali system. Show the nmap command and results similar to the one below.(make sure to document this in your tech journal)
+Deliverable 2. Figure out how to enable Remote Desktop Services on your windows 10 system using powershell or the command prompt and conduct an nmap scan against the rdp tcp port from your kali system. Show the nmap command and results similar to the one below.
+
+to enable remote desktop go to settings, system, remote desktop, and then turn on enable remote desktop. The TCP port associated with RDP is 3389.
 
 ![image](https://github.com/user-attachments/assets/fb2a29ef-fd89-417b-88c9-46de032b1c4f)
 

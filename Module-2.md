@@ -86,9 +86,33 @@ output
 
 ![image](https://github.com/user-attachments/assets/158a527e-554e-4c86-99b4-45eadfb752a7)
 
+3. I could not find the file in Kali as the directory /dev/tcp does not exist. However, after researching I discovered that it's not a physical file but a feature in Bash that tells the shell to open a TCP connection to the specified host and port. 
 
+4.  Screenshot of the output of a default Nmap scan ran against 10.0.5.31
 
+![image](https://github.com/user-attachments/assets/d8b65128-e1bf-4647-816b-bd9afa223da3)
 
+5. Screenshot of a Wireshark capture of a default Nmap scan with a syn/ack of the open TCP port 22
+
+![image](https://github.com/user-attachments/assets/9c294958-5ec4-40ed-a52e-dbb78138c713)
+
+Wireshark capture of the start of the Nmap scan
+
+![image](https://github.com/user-attachments/assets/564cec9b-6f68-42b6-9782-1e813a0907be)
+
+6. Wireshark capture of a Nmap scan of 10.0.5.31 with port 3389 specified
+
+![image](https://github.com/user-attachments/assets/6fc0776e-e349-49e9-9db7-c1f9b7b4f1e2)
+
+The same scan ran without sudo
+
+![image](https://github.com/user-attachments/assets/16086a7e-8f41-469c-a8ea-1e76a747439f)
+
+When run without sudo the icmp ping request and the timestamp request are not captured. 
+
+7. Wireshark capture of the Nmap scan with the -Pn flag added
+
+![image](https://github.com/user-attachments/assets/ffcf4366-0ac5-4f79-893a-93807e7406f0)
 
 
 

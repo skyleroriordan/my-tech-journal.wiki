@@ -21,6 +21,7 @@ DNS can be a treasure trove of information for penetration testers.  Hostnames, 
 
 ![image](https://github.com/user-attachments/assets/0f14d762-b6e2-4da7-9db2-152d36c84b41)
 
+[Script](https://github.com/skyleroriordan/my-tech-journal/blob/f05efb0627e9af2bf9531effae756b10b702b264/sec335/dnslookup.sh)
 
 5. shows the nmap run and output as well as the parsing of dns-servers2.txt 
 

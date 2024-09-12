@@ -33,4 +33,4 @@ DNS can be a treasure trove of information for penetration testers.  Hostnames, 
 
 7. zt.txt should have some useful information, see what you can do to parse it in a manner that we have a hostname and associated ip address. 
 
-Reflection:
+Reflection: In this lab, I explored DNS enumeration. I implemented a script that uses a network prefix to person lookups via a specified DNS server. I learned more about how DNS queries and zone transfers work.

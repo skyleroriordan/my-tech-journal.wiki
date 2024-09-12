@@ -11,6 +11,8 @@ DNS can be a treasure trove of information for penetration testers.  Hostnames, 
 
 ![image](https://github.com/user-attachments/assets/d6575d2b-ed88-485c-8359-ac05a9956963)
 
+[Script](https://github.com/skyleroriordan/my-tech-journal/blob/f05efb0627e9af2bf9531effae756b10b702b264/sec335/portscanner2.sh)
+
 3. script that takes a network prefix and a specific dns server in which to perform a lookup.  Assume a /24 network. 
 
 ![image](https://github.com/user-attachments/assets/edf68375-ada9-4d92-b1ae-0c795eee9bdf)

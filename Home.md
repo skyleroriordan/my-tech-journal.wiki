@@ -13,3 +13,5 @@
 [SYS-265](https://github.com/skyleroriordan/my-tech-journal/wiki/SYS%E2%80%90265)
 
 [SEC-335](https://github.com/skyleroriordan/my-tech-journal/wiki/SEC%E2%80%90335-Home)
+
+[SEC-345](https://github.com/skyleroriordan/my-tech-journal/wiki/SEC%E2%80%90345)

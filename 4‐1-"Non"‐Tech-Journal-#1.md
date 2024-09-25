@@ -9,6 +9,7 @@
 * Conformity Bias: When a judgment is made based on someone's appearance or body language. 
 
 # Risk Management Framework
+## NIST RMF
 RMF is a standard from the US government that helps secure computers and networks. Developed by NIST.
 
 It has 7 steps
@@ -19,4 +20,32 @@ It has 7 steps
 5. Asscess: have a third party come in and verify
 6. Authorize: the information system is then either given authorization or not
 7. Monitor: The security controls are then always monitored 
+
+## Risk Assessment
+Identifies: Relevant threats, Vulnerabilities, Impact, and the likelihood of harm
+
+steps:
+1. Inventory and assign asset value
+2. research assets and list threats
+3. perform threat analysis
+4. get the loss potential
+5. research countermeasures 
+6. do a cost-benefit analysis of countermeasures
+
+## Risk Treatment
+There are a few strategies
+
+Risk Acceptance: Used if the cost of the countermeasure is bigger than the loss associated with the risk. 
+
+Risk Avoidance: The selection of alternate options that are less associated with the risk.
+
+Risk Transference: Putting the cost of loss onto another organization
+
+Risk Mitigation: Impemeding safeguards and controls to reduce and/or block threats
+
+Ignoring Risk: Just pretending it doesn't exit
+
+Risk 
+
+
 

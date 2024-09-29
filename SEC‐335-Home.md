@@ -6,4 +6,6 @@
 
 [Module 3](https://github.com/skyleroriordan/my-tech-journal/wiki/Module-3)
 
-[Module 4](https://github.com/skyleroriordan/my-tech-journal/wiki/Module-4)
+[Module 4](https://github.com/skyleroriordan/my-tech-journal/wiki/Module-04)
+
+[Module 5](https://github.com/skyleroriordan/my-tech-journal/wiki/Module-5)

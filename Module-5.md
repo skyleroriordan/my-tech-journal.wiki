@@ -34,4 +34,6 @@ The command I used was `sudo hyrda -l bilbo -P bilbo.mangled.txt -f http-post://
 
 For an SSH attack I used the command `sudo hydra -l bilbo.baggins -P bilbo.mangled.txt -f 10.0.5.21 -t 4 ssh`
 
-**refelction:**
+**reflection:**
+
+My own passwords are mostly not guessable. They are not included in rockyou.txt. I use different cases, numbers, and special characters in all my passwords. I could improve them by making them to be longer. 

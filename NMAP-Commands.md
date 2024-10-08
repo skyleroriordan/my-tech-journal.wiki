@@ -1,6 +1,6 @@
--sS: syn scan (default)
+-sS: syn scan (default with root)
 
--sT: TCP connect scan
+-sT: TCP connect scan (default no root)
 
 -sU: UDP scan
 

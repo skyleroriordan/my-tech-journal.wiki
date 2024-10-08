@@ -11,3 +11,5 @@
 [Module 5](https://github.com/skyleroriordan/my-tech-journal/wiki/Module-5)
 
 [Module 6](https://github.com/skyleroriordan/my-tech-journal/wiki/Module-6)
+
+[Module 7](https://github.com/skyleroriordan/my-tech-journal/wiki/Module-7)

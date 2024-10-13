@@ -20,5 +20,11 @@ I found a password in the file that happened to work for ssh login for peregrin.
 
 I then logged into the MariaDB server using `/bin/mysql -u root -p` and then entered the password from LocalSettings.php. I then used `use mediawiki; `to access the database. I used `SELECT user_name, user_password FROM user;` to find a user and an associated hashed password. 
 
+I had to edit the hash to work with Hashcat. Then made a txt file of the passwords starting with p in rockyou.txt using `egrep '^p' rockyou.txt > pippinpassy.txt`
+
+
+
+
+
 
 

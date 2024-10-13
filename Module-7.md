@@ -22,7 +22,9 @@ I then logged into the MariaDB server using `/bin/mysql -u root -p` and then ent
 
 I had to edit the hash to work with Hashcat. Then made a txt file of the passwords starting with p in rockyou.txt using `egrep '^p' rockyou.txt > pippinpassy.txt`
 
+The hash seems to be hashed with PBKDF2-SHA512 so I used the -m 12100 flag when running hashcat.
 
+Hashcat Command: hashcat -m 12100 -a 0 -o crackedpip.txt hashcatpip.txt pippinpassy.txt
 
 
 

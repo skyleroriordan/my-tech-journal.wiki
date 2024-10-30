@@ -8,7 +8,7 @@ To find the IP I used the script [dnslookup.sh](https://github.com/skyleroriorda
 This showed that the IP of gloin.shire.org is `10.0.5.31`
 
 ### Open Ports
-Doing an nmap scan revealed that ports `22 (ssh) 433 (https), and 3389 (ms-wbt-server)` are open
+Doing an nmap scan revealed that ports `22` (ssh), `433` (https), and `3389`(ms-wbt-server) are ope
 
 ### Discovered Vulnerability
 

@@ -12,8 +12,10 @@ Doing an nmap scan revealed that ports `22` (ssh), `433` (https), and `3389`(ms-
 
 ![image](https://github.com/user-attachments/assets/0e65f26f-887a-4d0d-a7d1-1d2e186f2aee)
 
-
 ### Discovered Vulnerability
+
+Went to `https://10.0.5.31` and found this webpage with a box to enter a reference code
+![image](https://github.com/user-attachments/assets/08fb55b0-0915-48b8-84e4-21db919c24ca)
 
 ### How you achieved a foothold
 

@@ -1,8 +1,14 @@
 # Lab 9.2 - Exploiting Gloin
 
 ### Target IP Address
+To find the IP I used the script [dnslookup.sh](https://github.com/skyleroriordan/my-tech-journal/blob/f05efb0627e9af2bf9531effae756b10b702b264/sec335/dnslookup.sh) which I created in a previous lab. 
+
+![image](https://github.com/user-attachments/assets/fcfd57a1-c4dc-4e27-a141-b92816c2a5bd)
+
+This showed that the IP of gloin.shire.org is `10.0.5.31`
 
 ### Open Ports
+
 
 ### Discovered Vulnerability
 

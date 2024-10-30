@@ -17,7 +17,18 @@ Doing an nmap scan revealed that ports `22` (ssh), `433` (https), and `3389`(ms-
 Went to `https://10.0.5.31` and found this webpage with a box to enter a reference code
 ![image](https://github.com/user-attachments/assets/08fb55b0-0915-48b8-84e4-21db919c24ca)
 
+Used searchsploit and found 4 possible exploits
+
+![image](https://github.com/user-attachments/assets/152355d8-9789-4ea4-b29a-7ecc1e8a7dd5)
+
 ### How you achieved a foothold
+Decided to try out [exploit 50390](https://www.exploit-db.com/exploits/50390)
+![image](https://github.com/user-attachments/assets/ac18ada5-289a-4bbb-9e44-b53f83356b2b)
+
+Going to `https://10.0.5.31/entance_exam/admin/login.php` gives the option to login as admin. If `admin' or '1'='1` is entered as the username then it logs in as admin.
+![image](https://github.com/user-attachments/assets/64500228-592e-468b-8134-ac1fcd0541ef)
+![image](https://github.com/user-attachments/assets/be7c4f66-148c-45af-a5ea-83ea2ac80d7d)
+
 
 ### How you achieved root/Administrative level compromise
 

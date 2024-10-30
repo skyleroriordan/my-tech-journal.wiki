@@ -10,6 +10,9 @@ This showed that the IP of gloin.shire.org is `10.0.5.31`
 ### Open Ports
 Doing an nmap scan revealed that ports `22` (ssh), `433` (https), and `3389`(ms-wbt-server) are open.
 
+![image](https://github.com/user-attachments/assets/0e65f26f-887a-4d0d-a7d1-1d2e186f2aee)
+
+
 ### Discovered Vulnerability
 
 ### How you achieved a foothold

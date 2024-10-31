@@ -32,7 +32,7 @@ Going to `https://10.0.5.31/entance_exam/admin/login.php` gives the option to lo
 This got me into the system but I still didn't have the root password
 
 ### How you achieved root/Administrative level compromise
-Exploit 50398 should give out the admin password
+Exploit [50398](https://www.exploit-db.com/exploits/50398)should give out the admin password
 ![image](https://github.com/user-attachments/assets/496c6a3f-50c9-4b2c-b062-e0962210f8ff)
 
 

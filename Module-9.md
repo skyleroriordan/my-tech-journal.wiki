@@ -42,6 +42,9 @@ Using the SQL injection `https://10.0.5.31/entrance_exam/admin/view_enrollee.php
 The hash looked like md5. Ran hash-identifier to check.
 ![image](https://github.com/user-attachments/assets/bbd28a69-db46-415a-879b-3a35e167c283)
 
+used hashcat to decrypt the password using -m 0 to indicate md5
+![image](https://github.com/user-attachments/assets/653ae653-f601-400d-8a19-fa53b289a493)
+
 
 ### User Flag
 

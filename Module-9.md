@@ -51,7 +51,11 @@ the output showed the password was Moria2Featon6'
 
 
 ### User Flag
+![image](h
+![image](https://github.com/user-attachments/assets/278ded6a-bd98-4210-9b0c-4f86b90ce19d)
 
 ### Root Flag
+![image](https://github.com/user-attachments/assets/de250bc1-a240-4bb0-81c9-2ac1fe14edfa)
 
 ### How might the vulnerabilities be mitigated by the systems administrator and developer?
+First, the admin password should be much more complex and not an easily crackable default one. The site should also make use of prepared statements

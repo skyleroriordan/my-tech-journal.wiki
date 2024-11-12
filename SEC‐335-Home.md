@@ -17,3 +17,5 @@
 [Module 8](https://github.com/skyleroriordan/my-tech-journal/wiki/Module-8)
 
 [Module 9](https://github.com/skyleroriordan/my-tech-journal/wiki/Module-9)
+
+[Module 10](https://github.com/skyleroriordan/my-tech-journal/wiki/Module-10)

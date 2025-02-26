@@ -111,6 +111,12 @@ created a firewall and zone policy for LAN-to-DMZ with rules that allow 80/tcp f
 
 `set firewall name LAN-to-DMZ rule 2 action accept`
 
+### Fw-mgmt
+configured fw-mgmt in a similar manner with 2 zones LAN and MGMT. Assigned interfaces and firewalls. 
+
+Made rules on LAN-to-MGMT that allows 443/tcp and 22/tcp from mgmt01 on lan to wazuh, allows estalbled traffic back though, and allows 1514/tcp and 1515/tcp from LAN to wazuh.
+
+Made rules on MGMT-to-LAN that allows MGMT to initiate any connection to the LAN and DMZ as well as allow back established traffic
 
 
 

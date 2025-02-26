@@ -19,6 +19,62 @@ Created firewall zones, made drop and log rules and assigned firewalls to zones
 
 `set zone-policy zone DMZ from WAN firewall name WAN-to-DMZ`
 
-### Allow incoming http rule
+### Rules allowing incoming http and outgoing established connections
 Made a rule on fw01 letting http traffic from WAN to DMZ
-``
+
+`set firewall name WAN-to-DMZ rule 10`
+
+`set firewall name WAN-to-DMZ rule 10 destination address 172.16.50.3`
+
+`set firewall name WAN-to-DMZ rule 10 destination port 80`
+
+`set firewall name WAN-to-DMZ rule 10 protocol tcp`
+
+`set firewall name WAN-to-DMZ rule 10 action accept`
+
+`set firewall name DMZ-to-WAN rule 1 action accept`
+
+`set firewall name DMZ-to-WAN rule 1 state established enable`
+
+### created firewalls for LAN and DMZ
+`set firewall name DMZ-to-LAN default-action drop`
+
+`set firewall name LAN-to-DMZ default-action drop`
+
+`set firewall name LAN-to-DMZ enable-default-log`
+
+`set firewall name DMZ-to-LAN enable-default-log`
+
+`set zone-policy zone LAN from DMZ firewall name DMZ-to-LAN`
+
+`set zone-policy zone DMZ from LAN firewall name LAN-to-DMZ`
+
+### Debugging technique
+when connections fail look at logs for drop messages for ports
+
+### Fixing wazuh
+Created a rule to allow ports 1514 and 1515 though DMZ-to-LAN and to allow established connections
+
+`set firewall name DMZ-to-LAN rule 10 destination address 172.16.200.10`
+
+`set firewall name DMZ-to-LAN rule 10 destination port 1514,1515`
+
+`set firewall name DMZ-to-LAN rule 10 protocol tcp`
+
+`set firewall name DMZ-to-LAN rule 10 action accept`
+
+`set firewall name LAN-to-DMZ rule 11 state established enable`
+
+`set firewall name LAN-to-DMZ rule 11 action accept`
+
+
+
+
+
+
+
+
+
+
+
+

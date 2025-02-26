@@ -39,6 +39,8 @@ on fw-mgmt enabled rip on eth0(LAN) and advertised MGMT
 `set protocols rip network '172.16.200.0/28`
 
 ### Allow NAT
+To allow NAT traffic on fw-mgmt
+
 `set nat source rule 30 description "MGMT-LAN"`
 
 `set nat source rule 30 outbound-interface eth0`

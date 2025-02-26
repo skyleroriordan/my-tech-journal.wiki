@@ -38,12 +38,17 @@ on fw-mgmt enabled rip on eth0(LAN) and advertised MGMT
 
 `set protocols rip network '172.16.200.0/28`
 
-allow nat 
+### allow nat 
 `set nat source rule 30 description "MGMT-LAN"`
+
 `set nat source rule 30 outbound-interface eth0`
+
 `set nat source rule 30 source address 172.16.200.0/28`
+
 `set nat source rule 30 translation address masquerade`
+
 `set service dns forwarding allow-from 172.16.200.0/28`
+
 `set system name-server 172.16.150.2`
 
 

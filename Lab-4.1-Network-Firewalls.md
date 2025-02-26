@@ -67,6 +67,30 @@ Created a rule to allow ports 1514 and 1515 though DMZ-to-LAN and to allow estab
 
 `set firewall name LAN-to-DMZ rule 11 action accept`
 
+### LAN-to-WAN and WAN-to-LAN
+created firewalls and zone polices. LAN can initiate connections to WAN and can receive established connections.
+
+`set firewall name LAN-to-WAN default-action drop`
+
+`set firewall name WAN-to-LAN default-action drop`
+
+`set firewall name LAN-to-WAN enable-default-log`
+
+`set firewall name WAN-to-LAN enable-default-log`
+
+`set firewall name LAN-to-WAN rule 1 action accept`
+
+`set zone-policy zone WAN from LAN firewall name LAN-to-WAN`
+
+`set zone-policy zone LAN from WAN firewall name WAN-to-LAN`
+
+`set firewall name WAN-to-LAN rule 1 action accept`
+
+`set firewall name WAN-to-LAN rule 1 state related enable`
+
+`set firewall name WAN-to-LAN rule 1 state established enable`
+
+
 
 
 

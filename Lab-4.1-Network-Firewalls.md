@@ -90,6 +90,26 @@ created firewalls and zone polices. LAN can initiate connections to WAN and can 
 
 `set firewall name WAN-to-LAN rule 1 state established enable`
 
+### LAN to DMZ
+created a firewall and zone policy for LAN-to-DMZ with rules that allow 80/tcp from LAN to web01 and 22/tcp from mgmt01 to DMZ
+
+`set firewall name LAN-to-DMZ rule 1 destination address 172.16.50.3`
+
+`set firewall name LAN-to-DMZ rule 1 destination port 80`
+
+`set firewall name LAN-to-DMZ rule 1 protocol tcp`
+
+`set firewall name LAN-to-DMZ rule 1 action accept`
+
+`set firewall name LAN-to-DMZ rule 2 source address 172.16.150.10`
+
+`set firewall name LAN-to-DMZ rule 2 destination address 172.16.50.0/29`
+
+`set firewall name LAN-to-DMZ rule 2 destination port 22`
+
+`set firewall name LAN-to-DMZ rule 2 protocol tcp`
+
+`set firewall name LAN-to-DMZ rule 2 action accept`
 
 
 

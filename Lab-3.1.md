@@ -53,6 +53,10 @@ To allow NAT traffic on fw-mgmt
 
 `set system name-server 172.16.150.2`
 
+### exporting configs
+use this command to get configs into a txt file
+
+`show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack" >> output.txt`
 
 
 

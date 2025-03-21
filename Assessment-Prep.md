@@ -126,7 +126,13 @@ set hostname and add a local admin user
 
 `sudo -i`
 
-``
+`cat /home/skyler/key >> /home/skyler/.ssh/authorized_keys`
+
+`chown -R skyler:skyler /home/skyler/.ssh`
+
+`chmod 600 /home/skyler/.ssh/authorized_keys`
+
+`chmod 700 /home/skyler/.ssh`
 
 ## DHCP
 

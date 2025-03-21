@@ -93,6 +93,9 @@ Netplan should look like:
 
 should look like this:
 
+![{A2088ED5-7836-4334-A0F7-C85442D411F8}](https://github.com/user-attachments/assets/fb47c90b-2d60-4c3e-836a-56a28523bcd6)
+
+
 `sudo systemctl enable nginx`
 
 `sudo systemctl start nginx`
@@ -100,9 +103,13 @@ should look like this:
 `sudo systemctl status nginx`
 
 
-### Traveler
+## Traveler
 
+ip: 10.0.17.61/24
 
+gateway and dns: 10.0.17.2
+
+set hostname and add a local admin user
 
 
 ## DHCP

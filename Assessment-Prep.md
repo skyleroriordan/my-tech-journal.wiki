@@ -45,7 +45,7 @@ Vmware adapter 1: WAN, adapter 2: DMZ, adapter 3: LAN
 
 `set service ssh listen-address '172.16.150.2'`
 
-### NAT Source
+### NAT
 `set nat source rule 20 description 'NAT from DMZ to WAN'`
 
 `set nat source rule 20 outbound-interface 'eth0'`
@@ -69,6 +69,30 @@ Vmware adapter 1: WAN, adapter 2: DMZ, adapter 3: LAN
 `set nat source rule 30 source address '172.16.200.0/28'`
 
 `set nat source rule 30 translation address 'masquerade'`
+
+`set nat destination rule 22 description 'SSH to jump'`
+
+`set nat destination rule 22 destination port '22'`
+
+`set nat destination rule 22 inbound-interface 'eth0'`
+
+`set nat destination rule 22 protocol 'tcp'`
+
+`set nat destination rule 22 translation address '172.16.50.4'`
+
+`set nat destination rule 22 translation port '22'`
+
+`set nat destination rule 80 description 'HTTP to nginx'`
+
+`set nat destination rule 80 destination port '80'`
+
+`set nat destination rule 80 inbound-interface 'eth0'`
+
+`set nat destination rule 80 protocol 'tcp'`
+
+`set nat destination rule 80 translation address '172.16.50.3'`
+
+`set nat destination rule 80 translation port '80'`
 
 ## Nginx
 vmwareAdapter on DMZ

@@ -74,7 +74,7 @@ Vmware adapter 1: WAN, adapter 2: DMZ, adapter 3: LAN
 vmwareAdapter on DMZ
 
 ### start
-`sudo hostname ngnix01-skyler`
+`sudo hostname set-hostname ngnix01-skyler`
 
 `sudo useradd skyler -m -G sudo`
 

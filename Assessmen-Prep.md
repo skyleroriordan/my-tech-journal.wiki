@@ -12,8 +12,6 @@ Vmware adapter 1: WAN, adapter 2: DMZ, adapter 3: LAN
 
 `set system login user vyos authentication plaintext-password [PASSWORD]`
 
-`set system name-server '10.0.17.2'`
-
 ### set interfaces
 
 `set interfaces ethernet eth0 address '10.0.17.161/24'`

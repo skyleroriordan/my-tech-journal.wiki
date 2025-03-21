@@ -111,6 +111,22 @@ gateway and dns: 10.0.17.2
 
 set hostname and add a local admin user
 
+### ssh
+`Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`
+
+`Start-Service sshd`
+
+`Set-Service -Name sshd -StartupType Automatic`
+
+`ssh-keygen`
+
+`type C:\Users\skyler\.ssh\id_rsa.pub | ssh skyler@10.0.17.161 "cat >> key"`
+
+`ssh 10.0.17.161`
+
+`sudo -i`
+
+``
 
 ## DHCP
 

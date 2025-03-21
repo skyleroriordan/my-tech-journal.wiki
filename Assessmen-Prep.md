@@ -88,7 +88,7 @@ Netplan should look like:
 `sudo apt update`
 `sudo apt install nginx`
 
-
+sudo vi /var/www/html/index.html
 
 
 

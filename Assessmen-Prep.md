@@ -37,7 +37,7 @@ Vmware adapter 1: WAN, adapter 2: DMZ, adapter 3: LAN
 
 `set service dns forwarding allow-from '172.16.50.0/29'`
 
-set service dns forwarding listen-address '172.16.150.2'``
+`set service dns forwarding listen-address '172.16.150.2'`
 
 `set service dns forwarding listen-address '172.16.50.2'`
 

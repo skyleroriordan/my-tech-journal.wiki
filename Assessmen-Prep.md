@@ -86,6 +86,11 @@ vmwareAdapter on DMZ
 
 Netplan should look like:
 
+### Install Nginx
+`sudo apt update`
+`sudo apt install nginx`
+
+
 
 
 

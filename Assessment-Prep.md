@@ -135,10 +135,30 @@ set hostname and add a local admin user
 `chmod 700 /home/skyler/.ssh`
 
 ## DHCP
+vmware adapter on LAN
 
-``
+`sudo hostnamectl set-hostname dhcp01-skyler`
 
-``
+`sudo useradd skyler -m -G sudo -s /bin/bash`
+
+`sudo passwd skyler`
+
+`sudo vi /etc/netplan/00-installer-config.yaml`
+
+config should look like:
+
+`sudo apt update`
+
+`sudo apt install isc-dhcp-server`
+
+`sudo vi /etc/dhcp/dhcpd.conf`
+
+config should look like:
+
+`systemctl enable dhcpd`
+
+`systemctl start dhcpd`
+
 
 
 

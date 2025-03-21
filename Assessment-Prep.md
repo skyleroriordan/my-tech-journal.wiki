@@ -43,21 +43,21 @@ Vmware adapter 1: WAN, adapter 2: DMZ, adapter 3: LAN
 `set service ssh listen-address '172.16.150.2'`
 
 ### NAT
-`set nat source rule 20 description 'NAT from DMZ to WAN'`
-
-`set nat source rule 20 outbound-interface 'eth0'`
-
-`set nat source rule 20 source address '172.16.50.0/29'`
-
-`set nat source rule 20 translation address 'masquerade'`
-
-`set nat source rule 10 description 'NAT from LAN to WAN'`
+`set nat source rule 10 description 'NAT from DMZ to WAN'`
 
 `set nat source rule 10 outbound-interface 'eth0'`
 
-`set nat source rule 10 source address '172.16.150.0/24'`
+`set nat source rule 10 source address '172.16.50.0/29'`
 
 `set nat source rule 10 translation address 'masquerade'`
+
+`set nat source rule 20 description 'NAT from LAN to WAN'`
+
+`set nat source rule 20 outbound-interface 'eth0'`
+
+`set nat source rule 20 source address '172.16.150.0/24'`
+
+`set nat source rule 20 translation address 'masquerade'`
 
 `set nat source rule 30 description 'NAT from MGMT to WAN'`
 

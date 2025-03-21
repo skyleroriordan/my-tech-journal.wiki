@@ -83,8 +83,9 @@ vmwareAdapter on DMZ
 `sudo nano /etc/netplan/00-installer-config.yaml`
 
 Netplan should look like:
+![{8FE313EC-3A93-43D4-9FEA-E674486BD591}](https://github.com/user-attachments/assets/314a9200-7254-4042-8e46-0e6c57e1c9bf)
 
-
+`sudo natplan apply`
 
 ### Install Nginx
 `sudo apt update`

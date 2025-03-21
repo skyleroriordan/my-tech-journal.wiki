@@ -89,7 +89,7 @@ Netplan should look like:
 
 `sudo apt install nginx`
 
-`sudo vi /var/www/html/index.html`
+`sudo vi /var/www/html/index.nginx-debian.html`
 
 should look like this:
 

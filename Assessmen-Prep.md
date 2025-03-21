@@ -93,6 +93,20 @@ Netplan should look like:
 
 `sudo vi /var/www/html/index.html`
 
+should look like this:
+
+`sudo systemctl enable nginx`
+
+`sudo systemctl start nginx`
+
+`sudo systemctl status nginx`
+
+## DHCP
+
+``
+
+``
+
 
 
 

@@ -72,3 +72,22 @@ set service dns forwarding listen-address '172.16.150.2'``
 
 `set nat source rule 30 translation address 'masquerade'`
 
+## Nginx
+vmwareAdapter on DMZ
+
+### start
+`sudo hostname ngnix01-skyler`
+
+`sudo useradd skyler -m -G sudo`
+
+`sudo passwd skyler`
+
+`sudo nano /etc/netplan/00-installer-config.yaml`
+
+Netplan should look like:
+
+
+
+
+
+

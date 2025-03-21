@@ -6,7 +6,7 @@ Vmware adapter 1: WAN, adapter 2: DMZ, adapter 3: LAN
 
 ### start
 
-`set system host-name 'edg01-skyler'`
+`set system host-name 'edge01-skyler'`
 
 `set system name-server '10.0.17.2'`
 

@@ -29,7 +29,7 @@ Vmware adapter 1: WAN, adapter 2: DMZ, adapter 3: LAN
 ### Routing, DNS and SSH
 `set protocols rip interface eth2`
 
-`set protocols rip network '172.16.50.0/29'`
+`set protocols rip network '172.16.150.0/29'`
 
 `set protocols static route 0.0.0.0/0 next-hop 10.0.17.2`
 

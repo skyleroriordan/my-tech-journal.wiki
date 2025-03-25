@@ -182,10 +182,9 @@ config should look like:
 
 ![{0E9A3A29-D4A1-4FCD-8CA1-4629C51FD0C0}](https://github.com/user-attachments/assets/7d47752c-1240-429a-a6cd-1bbcfbfb5345)
 
+`sudo systemctl enable isc-dhcp-server`
 
-`sudo systemctl enable isc-dhcp-server.service`
-
-`sudo systemctl start isc-dhcp-server.service`
+`sudo systemctl start isc-dhcp-server`
 
 ### Wazuh-Agents
 

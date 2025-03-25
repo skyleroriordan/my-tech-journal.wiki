@@ -67,6 +67,30 @@ Vmware adapter 1: WAN, adapter 2: DMZ, adapter 3: LAN
 
 `set nat source rule 30 translation address 'masquerade'`
 
+`set nat destination rule 2 description 'SSH to jump'`
+
+`set nat destination rule 2 inbound-interface 'eth0'`
+
+`set nat destination rule 2 destination port '22'`
+
+`set nat destination rule 2 protocol 'tcp'`
+
+`set nat destination rule 2 translation address '172.16.50.4'`
+
+`set nat destination rule 2 translation port '22`
+
+`set nat destination rule 8 description 'HTTP to nginx'`
+
+`set nat destination rule 8 destination port '80'`
+
+`set nat destination rule 8 inbound-interface 'eth0'`
+
+`set nat destination rule 8 protocol 'tcp'`
+
+`set nat destination rule 8 translation address '172.16.50.3'`
+
+`set nat destination rule 8 translation port '80'`
+
 ## Nginx
 vmwareAdapter on DMZ
 

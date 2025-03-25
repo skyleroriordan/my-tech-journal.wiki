@@ -104,6 +104,7 @@ vmwareAdapter on DMZ
 `sudo nano /etc/netplan/00-installer-config.yaml`
 
 Netplan should look like:
+
 ![{8FE313EC-3A93-43D4-9FEA-E674486BD591}](https://github.com/user-attachments/assets/314a9200-7254-4042-8e46-0e6c57e1c9bf)
 
 `sudo natplan apply`
@@ -179,12 +180,24 @@ config should look like:
 
 config should look like:
 
-`systemctl enable dhcpd`
-
-`systemctl start dhcpd`
+![{0E9A3A29-D4A1-4FCD-8CA1-4629C51FD0C0}](https://github.com/user-attachments/assets/7d47752c-1240-429a-a6cd-1bbcfbfb5345)
 
 
+`sudo systemctl enable isc-dhcp-server.service`
 
+`sudo systemctl start isc-dhcp-server.service`
+
+### Wazuh-Agents
+
+to make dhcp01-skyler and nginx01-skyler into wazuh agents, run this command on the agent.
+
+`curl -so wazuh-agent-4.3.11.deb https://packages.wazuh.com/4.x/apt/pool/main/w/wazuh-agent/wazug-agent_4.3.11-1_amd64.deb && sudo WAZUH_MANAGER='172.16.200.10' WAZUH_AGENT_GROUP='linux' dpkg -i ./wazuh-agent-4.3.11.deb`
+
+`sudo systemctl daemon-reload`
+
+`sudo systemctl enable wazuh-agent`
+
+`sudo systemctl start wazuh-agent`
 
 
 

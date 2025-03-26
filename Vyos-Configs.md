@@ -4,4 +4,4 @@ Command to get configs:
 
 [FW01 Configs](https://github.com/skyleroriordan/my-tech-journal/blob/main/SEC350/fw01.txt)
 
-[fw-mgmt configs](https://github.com/skyleroriordan/my-tech-journal/blob/main/SEC350/fw-mgmt.txt)
+[FW-MGMT Configs](https://github.com/skyleroriordan/my-tech-journal/blob/main/SEC350/fw-mgmt.txt)

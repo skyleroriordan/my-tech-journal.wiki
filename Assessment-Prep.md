@@ -172,6 +172,9 @@ vmware adapter on LAN
 
 config should look like:
 
+![{A95E144E-6169-4677-88BE-F729E7191EBD}](https://github.com/user-attachments/assets/bf23a74b-fa68-43f8-a629-4b49f71982cc)
+
+
 `sudo apt update`
 
 `sudo apt install isc-dhcp-server`

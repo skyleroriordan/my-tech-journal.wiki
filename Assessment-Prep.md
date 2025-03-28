@@ -1,6 +1,3 @@
-## Network Diagram
-![{1CBA459C-EB7C-4F4B-A73D-22B42F7B0164}](https://github.com/user-attachments/assets/9320fbea-fb6a-4af4-9167-686f450c761d)
-
 ## Edge01
 Vmware adapter 1: WAN, adapter 2: DMZ, adapter 3: LAN
 

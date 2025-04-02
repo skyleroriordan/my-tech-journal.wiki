@@ -33,7 +33,15 @@ Then in a PowerShell terminal on traveler, I ran the following:
 `sudo passwd -d skyler-jump`
 
 ### Wazuh Agent on Jump
+Since the box I used for jump-skyler is running CentOS, I ran the command to install the agent 
 
+`sudo WAZUH_MANAGER='172.16.200.10' WAZUH_AGENT_GROUP='linux' yum install https://packages.wazuh.com/4.x/yum/wazuh-agent-4.3.11-1.x86_64.rpm`
+
+To start the agent, I ran
+
+`sudo systemctl daemon-reload`
+`sudo systemctl enable wazuh-agent`
+`sudo systemctl start wazuh-agent`
 
 
 ### Reflection

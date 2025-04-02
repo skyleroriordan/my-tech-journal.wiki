@@ -32,5 +32,12 @@ Then in a PowerShell terminal on traveler, I ran the following:
 `chmod 700 /home/skyler-jump/.ssh/`
 `sudo passwd -d skyler-jump`
 
+### Wazuh Agent on Jump
+
+
+
+### Reflection
+I had many issues with this lab, particularly with the SSH part. I was able to set up the port forwarding and the NAT rules, but I couldn't get it to be passwordless, so I put the lab off. Then, due to the decommissioning of boxes during the assessment, I had to redo a good amount of the lab. 
+
 
 

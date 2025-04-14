@@ -26,5 +26,5 @@ To open tunnel on traveler use
 
 `ssh -N -L 13389:172.16.200.11:3389 skyler-jump@10.0.17.161 -i .\.ssh\jump-skyler -v`
 
-then open rdp and type 127.0.0.1:13389 to get into mgtm02
+then open rdp and type 127.0.0.1:13389 to get into mgmt02
 

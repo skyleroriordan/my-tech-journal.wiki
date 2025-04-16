@@ -10,12 +10,12 @@
 |Host|IP|
 |----|--|
 |traveler-skyler|10.0.17.161|
-|edge01-skyler|10.0.17.161(eth0) 172.16.50.2(eth1) 172.16.150.2(eth2)|
+|edge01-skyler|10.0.17.161 (eth0) 172.16.50.2 (eth1) 172.16.150.2 (eth2)|
 |nginx-skyler|172.16.50.3|
 |jump-skyler|172.16.50.4|
 |mgmt01-skyler|172.16.150.10|
 |DHCP-skyler|172.16.150.99|
 |wks01-skyler|172.16.150.xx|
-|fw-mgmt|172.16.150.3(eth0) 172.16.200.2(eth1)|
+|fw-mgmt|172.16.150.3 (eth0) 172.16.200.2 (eth1)|
 |wazuh-skyler|172.16.200.10|
 |mgmt02-skyler|172.16.200.11|

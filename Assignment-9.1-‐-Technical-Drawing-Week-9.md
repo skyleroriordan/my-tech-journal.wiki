@@ -1,7 +1,7 @@
 ![sec350 drawio](https://github.com/user-attachments/assets/9982c2cf-ff99-4591-8647-184f8d3ec4d4)
 
-|Description|Addresses|
-|-----------|---------|
+|Name|Addresses|
+|----|---------|
 |SEC350-WAN|10.0.17.0/24|
 |DMZ|172.16.50.0/29|
 |LAN|172.16.150.0/24|

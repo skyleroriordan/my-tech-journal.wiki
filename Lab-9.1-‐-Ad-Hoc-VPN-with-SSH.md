@@ -16,8 +16,6 @@ add firewall rule on LAN-to-MGMT on fw-mgmt
 
 `set firewall name LAN-to-MGMT rule 4 description rdp`
 
-`set firewall name LAN-to-MGMT rule 4 destination address 172.16.200.11`
-
 `set firewall name LAN-to-MGMT rule 4 destination port 3389`
 
 `set firewall name LAN-to-MGMT rule 4 protocol tcp`

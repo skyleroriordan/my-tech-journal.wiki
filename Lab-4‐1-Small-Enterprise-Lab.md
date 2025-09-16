@@ -24,7 +24,9 @@ interface gig1/0/2
 switchport mode trunk 
 switchport trunk native vlan 110 
 switchport nonegotiate 
-swtichport trunk allowed vlan 100,110```
+swtichport trunk allowed vlan 100,110
+
+```
 
 ### North-West-Wing Switch
 ```vlan 100 
@@ -38,7 +40,10 @@ interface gig0/1
 switchport mode trunk
 switchport nonegotiate
 switchport trunk native vlan 100
-switchport trunk allowed vlan 100,110```
+switchport trunk allowed vlan 100,110
+
+```
+
 
 ### South-West-Wing-Switch
 ```vlan 100 

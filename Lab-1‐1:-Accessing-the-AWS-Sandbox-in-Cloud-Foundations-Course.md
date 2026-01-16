@@ -8,4 +8,4 @@ To get account number and user ID use command: `aws sts get-caller-identity`
 
 Click AWS button to get to AWS console home
 
-To launch an EC2 instance search for EC2 on the AWS console and go to click launch instance from the EC2 dashboard.
+To launch an EC2 instance search for EC2 on the AWS console and go to click launch instance from the EC2 dashboard. Name the instance and use default key pair. Create new security group that lets in inbound ssh. Then launch.
